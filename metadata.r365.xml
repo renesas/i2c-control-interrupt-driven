@@ -109,7 +109,8 @@
         <domain>Embedded Sensor Communication</domain>
         <technology>I2C, External IRQ, FreeRTOS, Bare Metal</technology>
         <subCategory>Interrupt-Driven Motion Sensing</subCategory>
-      </classification>	  
+      </classification>	
+	  
 	<supportedBoards>
 		<board>
 			<name>FPB-RA2E3</name>
@@ -139,6 +140,7 @@
 			<projectSourceType>CMAKE</projectSourceType>
 		</board>		
 	</supportedBoards>
+	
       <dependencies>
         <dependency>Renesas Flexible Software Package (FSP) v6.5.0</dependency>
         <dependency>FreeRTOS/Bare Metal</dependency>
