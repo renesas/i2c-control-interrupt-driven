@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
-<pesMetadata>
+<sbbMetadata>
   <releaseMetadata>
-    <pesName>I2C Control - Interrupt Driven</pesName>
+    <sbbName>I2C Control - Interrupt Driven</sbbName>
     <version>1.0.0</version>
     <releaseDate>2026-10-26</releaseDate>
     <releaseType>Reference Implementation</releaseType>
@@ -100,7 +100,7 @@
         <name>I2C Sensor Control Interrupt Driven </name>
         <shortName>rs_i2c_if</shortName>
         <category>Communications and Sensing</category>
-        <pesType>Reusable use-case-specific reference source code</pesType>
+        <sbbType>Reusable use-case-specific reference source code</sbbType>
       </identity>
       <description>
         <summary>I2C Sensor Control Interrupt Driven software building block</summary>
@@ -246,4 +246,4 @@
       </validation>
     </performanceMetadata>
   </descriptiveMetadata>
-</pesMetadata>
+</sbbMetadata>
