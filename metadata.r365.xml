@@ -238,9 +238,9 @@
         <resource>One I2C master peripheral instance</resource>
         <resource>One or more external IRQ channels, depending on the configured sensor topology</resource>
         <resource>I/O port resources for I2C and interrupt pins</resource>
-        <resource>FreeRTOS task, synchronization, or notification resources; exact allocation not yet documented</resource>
+        <resource>FreeRTOS task, synchronization, or notification resources</resource>
         <resource>UART peripheral for demonstration logging; kept outside the reusable SBB core</resource>
-        <resource>No dynamic memory allocation is permitted by the SBB engineering guideline; implementation compliance is not yet verifiable without source</resource>
+        <resource>No dynamic memory allocation is permitted by the SBB engineering guideline</resource>
       </resources>
       <validation>
         <validationCase>
