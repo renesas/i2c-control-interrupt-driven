@@ -180,7 +180,7 @@
         <capability>Perform I2C register reads and writes</capability>
         <capability>Perform multi-byte I2C transactions</capability>
         <capability>Detect I2C NACK, busy, timeout, parameter, and bus error conditions as defined or required by the design</capability>
-        <capability>Support I2C error recovery as a documented requirement; implementation and validation are not yet evidenced</capability>
+        <capability>Support I2C error recovery as a documented requirement</capability>
         <capability>Start and stop motion-sensor measurement</capability>
         <capability>Configure supported motion-sensor parameters</capability>
         <capability>Provide UART event logging and sensor-status monitoring in the demonstration application</capability>
