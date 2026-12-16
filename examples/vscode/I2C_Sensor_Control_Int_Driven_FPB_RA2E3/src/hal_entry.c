@@ -12,7 +12,7 @@ bsp_ipc_semaphore_handle_t g_core_start_semaphore =
  * is called by main() when no RTOS is used.
  **********************************************************************************************************************/
 void hal_entry(void)
-{   /* Call the sbb demo here 12/15/2026-update 1*/
+{   /* Call the sbb demo here 12/16/2026-update 9:03 AM*/
     extern void i2c_sensor_control_demo(void);
     i2c_sensor_control_demo();
 
